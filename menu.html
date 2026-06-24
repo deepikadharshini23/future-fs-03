@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Cake World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">Cake World</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>     
+           <li><a href="cart.html">🛒 Cart (<span id="cartCount">0</span>)</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="section">
+    <h2>Our Menu</h2>
+    <input
+    type="text"
+    id="searchInput"
+    placeholder=" 🔍 Search cakes, pastries..."
+    onkeyup="searchProducts()">
+
+    <div class="cards">
+
+        <!-- Product 1 -->
+        <div class="card">
+            <img src="images/cake1.jpg" alt="Chocolate Cake">
+
+            <div class="card-content">
+                <h3>Chocolate Cake [500g]</h3>
+                <p>
+                    <del>₹599</del>
+                     <span class="offer-price">₹479</span>
+                </p>
+
+                <label>Weight:</label>
+
+                <select id="cake1Size">
+                    <option value="300">250g - ₹300</option>
+                    <option value="479" selected>500g - ₹479</option>
+                    <option value="899">1kg - ₹899</option>
+                    <option value="1699">2kg - ₹1699</option>
+                </select>
+
+                <br><br>
+
+                 <p class="discount">🔥 20% OFF</p>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐⭐ <span>4.9/5</span>
+                </div>
+
+                <button onclick="addCakeToCart('Chocolate Cake','cake1Size')">
+                    Add to Cart
+                </button>
+
+                <button onclick="orderCakeNow('Chocolate Cake','cake1Size')">
+                   Order Now
+                </button>
+
+
+            </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="card">
+            <img src="images/cake2.jpg" alt="Red Velvet Cake">
+
+            <div class="card-content">
+                <h3>Red Velvet Cake [500g]</h3>
+                    <p>
+                    <del>₹599</del>
+                     <span class="offer-price">₹479</span>
+                </p>
+
+                <label>Weight:</label>
+
+                <select id="cake2Size">
+                   <option value="300">250g - ₹300</option>
+                   <option value="479" selected>500g - ₹479</option>
+                   <option value="899">1kg - ₹899</option>
+                    <option value="1699">2kg - ₹1699</option>
+                </select>
+
+                <br><br>
+
+                <p class="discount">🔥 20% OFF</p>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐⭐ <span>4.8/5</span>
+                </div>
+
+                <button onclick="addCakeToCart('Red Velvet Cake','cake2Size')">
+                    Add to Cart
+                </button>
+
+                <button onclick="orderCakeNow('Red Velvet Cake','cake2Size')">
+                   Order Now
+                </button>
+
+                
+            </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="card">
+            <img src="images/pastry.jpg" alt="Croissant">
+
+            <div class="card-content">
+                <h3>Croissant</h3>
+                <p>
+                    <del>₹99</del>
+                     <span class="offer-price">₹75</span>
+                </p>
+                <p class="discount">🔥 20% OFF</p>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐ <span>4.6/5</span>
+                </div>
+
+                <button onclick="addToCart('croissant',75)">
+                     Add to Cart
+                </button>
+
+                <button onclick="showOrderForm('Croissant',75)">
+                    Order Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Product 4 -->
+         <div class="card">
+            <img src="images/cake3.jpg" alt="Chocolate Drip Cake">
+
+            <div class="card-content">
+                <h3>Chocolate Drip Cake [500g]</h3>
+                <p>
+                    <del>₹599</del>
+                     <span class="offer-price">₹479</span>
+                </p>
+
+                <label>Weight:</label>
+
+                <select id="cake3Size">
+                   <option value="300">250g - ₹300</option>
+                   <option value="479" selected>500g - ₹479</option>
+                   <option value="899">1kg - ₹899</option>
+                    <option value="1699">2kg - ₹1699</option>
+                </select>
+
+                <br><br>
+
+                <p class="discount">🔥 20% OFF</p>
+                
+
+                <div class="rating">
+                    ⭐⭐⭐⭐ <span>4.6/5</span>
+                </div>
+
+                <button onclick="addCakeToCart('Chocolate Drip Cake ','cake3Size')">
+                    Add to Cart
+                </button>
+
+                <button onclick="orderCakeNow('Chocolate Drip Cake ','cake3Size')">
+                   Order Now
+                </button>
+
+                
+            </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="card">
+            <img src="images/cake4.jpg" alt="Chocolate layer Slice">
+
+            <div class="card-content">
+                <h3>Chocolate layer Slice</h3>
+                <p>₹79</p>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐⭐ <span>4.9/5</span>
+                </div>
+
+                <button onclick="addToCart('Chocolate layer Slice',79)">
+                     Add to Cart
+                </button>
+
+                <button onclick="showOrderForm('Chocolate layer Slice',79)">
+                    Order Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="card">
+            <img src="images/cake5.jpg" alt="Tiramisu Slice">
+
+            <div class="card-content">
+                <h3>Tiramisu Slice</h3>
+                <p>₹79</p>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐ <span>4.6/5</span>
+                </div>
+
+                <button onclick="addToCart('Tiramisu Slice',79)">
+                    Add to Cart
+                </button>
+
+                <button onclick="showOrderForm('Tiramisu Slice',79)">
+                    Order Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="card">
+            <img src="images/cupcake1.jpg" alt="Choco-chip frosting Cupcake">
+
+            <div class="card-content">
+                <h3>Choco-chip frosting Cupcake</h3>
+                <p>₹55</p>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐ <span>4.7/5</span>
+                </div>
+
+                <button onclick="addToCart('Choco-chip frosting Cupcake',55)">
+                   Add to Cart
+                </button>
+
+                <button onclick="showOrderForm('Choco-chip frosting Cupcake',55)">
+                    Order Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="card">
+            <img src="images/cupcake2.jpg" alt="White chocolate StrawberrCupcake">
+
+            <div class="card-content">
+                <h3>White chocolate Strawberry Cupcake</h3>
+                <p>₹55</p>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐ <span>4.6/5</span>
+                </div>
+
+                <button onclick="addToCart('White chocolate Strawberr Cupcake',55)">
+                    Add to Cart
+                </button>
+
+                <button onclick="showOrderForm('White chocolate Strawberr Cupcake',55)">
+                    Order Now
+                </button>
+            </div>
+        </div>
+
+         <!-- Product 9 -->
+        <div class="card">
+            <img src="images/donut1.jpg" alt="classic party Donut">
+
+            <div class="card-content">
+                <h3>classic party Donut</h3>
+                <p>₹45</p>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐ <span>4.5/5</span>
+                </div>
+
+                <button onclick="addToCart('classic party Donut',45)">
+                    Add to Cart
+                </button>
+
+                <button onclick="showOrderForm('classic party Donut',45)">
+                    Order Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Product 10 -->
+        <div class="card">
+            <img src="images/waffle1.jpg" alt="Choco-Drizzle Berry Waffles">
+
+            <div class="card-content">
+                <h3>Choco-Drizzle Berry Waffles</h3>
+                <p>₹150</p>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐⭐<span>4.8/5</span>
+                </div>
+
+                <button onclick="addToCart('Choco-Drizzle Berry Waffles',150)">
+                    Add to Cart
+                </button>
+
+                <button onclick="showOrderForm('Choco-Drizzle Berry Waffles',150)">
+                    Order Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Product 11 -->
+        <div class="card">
+            <img src="images/cookie1.jpg" alt="Classic Chocolate chip Cookies">
+
+            <div class="card-content">
+                <h3>Classic Chocolate chip Cookies</h3>
+                <p>₹10</p>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐⭐<span>4.8/5</span>
+                </div>
+
+                <button onclick="addToCart('Classic Chocolate chip Cookies',10)">
+                    Add to Cart
+                </button>
+
+                <button onclick="showOrderForm('Classic Chocolate chip Cookies',10)">
+                    Order Now
+                </button>
+            </div>
+        </div>
+
+          <!-- Product 12 -->
+        <div class="card">
+            <img src="images/Classic Double Cheeseburger.jpg" alt="Classic Double Cheeseburger">
+
+            <div class="card-content">
+                <h3>Classic Double Cheeseburger/h3>
+                <p> ₹70 </p>
+                
+
+                <div class="rating">
+                    ⭐⭐⭐⭐⭐ <span>4.9/5</span>
+                </div>
+
+                <button onclick="addToCart('Classic Double Cheeseburger',70)">
+                     Add to Cart
+                </button>
+
+                <button onclick="showOrderForm('Fiesta Chicken Pizza',70)">
+                    Order Now
+                </button>
+            </div>
+        </div>
+
+         <!-- Product 13 -->
+        <div class="card">
+            <img src="images/Classic Supreme Pizza.jpg" alt="Classic supreme pizza">
+
+            <div class="card-content">
+                <h3>Classic supreme pizza</h3>
+                <p>
+                    <del>₹199</del>
+                     <span class="offer-price">₹169</span>
+                </p>
+                <p class="discount">🔥 15% OFF</p>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐ <span>4.7/5</span>
+                </div>
+
+                <button onclick="addToCart('classic supreme pizza',169)">
+                     Add to Cart
+                </button>
+
+                <button onclick="showOrderForm('Classic supreme pizza',169)">
+                    Order Now
+                </button>
+            </div>
+        </div>
+
+         <!-- Product 14 -->
+        <div class="card">
+            <img src="images/Fiesta Chicken Pizza.jpg" alt="Fiesta Chicken Pizza">
+
+            <div class="card-content">
+                <h3>Fiesta Chicken Pizza</h3>
+                <p>
+                    <del>₹250</del>
+                     <span class="offer-price">₹200</span>
+                </p>
+                <p class="discount">🔥 20% OFF</p>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐⭐ <span>4.9/5</span>
+                </div>
+
+                <button onclick="addToCart('Fiesta Chicken Pizza',200)">
+                     Add to Cart
+                </button>
+
+                <button onclick="showOrderForm('Fiesta Chicken Pizza',200)">
+                    Order Now
+                </button>
+            </div>
+        </div>
+
+           <!-- Product 15 -->
+        <div class="card">
+            <img src="images/Oreo Chocolate Milkshake.jpg" alt="Oreo Chocolate Milkshake">
+
+            <div class="card-content">
+                <h3>Oreo Chocolate Milkshake</h3>
+                <p>
+                    <del>₹120</del>
+                     <span class="offer-price">₹96</span>
+                </p>
+                <p class="discount">🔥 20% OFF</p>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐⭐ <span>4.9/5</span>
+                </div>
+
+                <button onclick="addToCart('Oreo Chocolate Milkshake',96)">
+                     Add to Cart
+                </button>
+
+                <button onclick="showOrderForm('Oreo Chocolate Milkshake',96)">
+                    Order Now
+                </button>
+            </div>
+        </div>
+
+        
+
+    </div>
+    <section class="section">
+
+    <h2>🛒 Shopping Cart</h2>
+
+
+    <ul id="cartItems"></ul>
+
+    <h3 id="cartTotal">
+        Total: ₹0
+    </h3>
+
+    <button onclick="checkoutCart()">
+    Checkout Cart
+    </button>
+
+   
+
+</section>
+
+<section id="checkoutSection" class="section" style="display:none;">
+
+    <h2>Checkout</h2>
+
+    <label>Full Name:</label>
+    <input type="text" id="customerName" required>
+
+    <br><br>
+
+    <label>Phone Number:</label>
+    <input type="tel" id="customerPhone" required>
+
+    <br><br>
+
+    <label>Delivery Address:</label>
+    <textarea id="customerAddress" rows="4" required></textarea>
+
+    <br><br>
+
+    <label>Payment Method:</label>
+
+    <select id="cartPayment">
+        <option>UPI</option>
+        <option>Cash on Delivery</option>
+       
+    </select>
+
+    <br><br>
+
+
+<label>Message on Cake:</label>
+
+<input
+    type="text"
+    id="cartCakeMessage"
+    placeholder="Happy Birthday Deepika">
+
+<br><br>
+
+<label>Birthday Add-ons:</label>
+
+<br>
+
+<input type="checkbox" id="cartTopper">
+Happy Birthday Topper (Free)
+
+<br>
+
+<input type="checkbox" id="cartCandle">
+Birthday Candle (Free)
+
+<br>
+
+<input type="checkbox" id="cartSnow">
+Snow Spray (+₹30)
+
+<br>
+
+<input type="checkbox" id="cartSparkler">
+Sparkling Candle (+₹20)
+
+<br><br>
+
+<p>* Final price will be confirmed by Cake World before processing the order.</p>
+
+<br><br>
+
+    <button onclick="placeCartOrder()">
+        Place Order
+    </button>
+
+</section>
+
+
+<section id="orderSection" class="section" style="display:none;">
+
+    <h2>Place Your Order</h2>
+
+    <h3 id="productName"></h3>
+
+   <label>Cake Size:</label>
+
+<select id="cakeSize" onchange="updatePrice()">
+
+    <option value="499" selected>
+        500g - ₹499
+    </option>
+
+    <option value="300">
+        250g - ₹300
+    </option>
+
+    <option value="899">
+        1 Kg - ₹899
+    </option>
+
+    <option value="1699">
+        2 Kg - ₹1699
+    </option>
+
+</select>
+
+<br><br>
+
+    <label>Quantity:</label>
+
+    <select id="quantity" onchange="updateTotal()">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+    </select>
+
+    <br><br>
+
+    <label>Payment Method:</label>
+
+    <select id="payment">
+        <option>UPI</option>
+        <option>Cash on Delivery</option>
+        <option>Card</option>
+    </select>
+
+    <br><br>
+
+    <label>Message on Cake:</label>
+
+    <input
+        type="text"
+        id="cakeMessage"
+        placeholder="Happy Birthday Deepika">
+
+    <br><br>
+
+    <label>Birthday Add-ons:</label>
+
+    <br><br>
+
+    <input type="checkbox" id="topper" onchange="updateTotal()">
+    <label for="topper">Happy Birthday Topper (Free)</label>
+
+    <br>
+
+    <input type="checkbox" id="candle" onchange="updateTotal()">
+    <label for="candle">Birthday Candle (Free)</label>
+
+    <br>
+
+    <input type="checkbox" id="snow" onchange="updateTotal()">
+    <label for="snow">Snow Spray Bottle (+₹30)</label>
+
+    <br>
+
+    <input type="checkbox" id="sparkler" onchange="updateTotal()">
+    <label for="sparkler">Sparkling Candle (+₹20)</label>
+
+    <br><br>
+
+    <h3 id="totalPrice">
+        Total: ₹0
+    </h3>
+
+    
+
+    <p id="deliveryInfo"></p>
+
+    <button onclick="confirmOrder()">
+        Confirm Order
+    </button>
+
+</section>
+
+    <footer class="footer">
+
+       <h2>Cake World 🎂</h2>
+
+       <p class="footer-quote">
+        " The Secret ingredient is always Love ❤️."
+        </p>
+
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="footer-social">
+
+        <a href="https://instagram.com/your_instagram" target="_blank">
+            📸 Instagram
+        </a>
+
+        <a href="mailto:cakeworld@gmail.com">
+            ✉️ Email
+        </a>
+
+        <a href="https://wa.me/918886768745" target="_blank">
+            💬 WhatsApp
+        </a>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 Cake World. All Rights Reserved.
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
